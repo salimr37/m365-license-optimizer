@@ -1,0 +1,7 @@
+"DisplayName","UserPrincipalName","Department","JobTitle","AccountEnabled","Reason","LastSignIn","CreatedDate","Licenses","EstAnnualSavings"
+"Avery Chen","avery.chen@contoso.com","Finance","Financial Analyst","False","Disabled","2026-01-14","2022-03-08","SPE_E3","432.00"
+"Jordan Patel","jordan.patel@contoso.com","Sales","Account Executive","False","Disabled","2025-11-02","2021-07-19","SPE_E3; POWER_BI_PRO","600.00"
+"Sam Okafor","sam.okafor@contoso.com","Engineering","Co-op Student","False","Disabled","2025-12-20","2025-05-05","ENTERPRISEPACK","276.00"
+"Priya Nair","priya.nair@contoso.com","Marketing","Coordinator","True","Inactive>60d","2026-03-29","2023-02-13","SPE_E3","432.00"
+"Lucas Moreau","lucas.moreau@contoso.com","Operations","Contractor","True","Inactive>60d","2026-03-11","2024-09-30","EXCHANGESTANDARD","48.00"
+"Test Mailbox 04","test.mailbox04@contoso.com","IT","","True","NeverSignedIn","Never","2024-11-21","ENTERPRISEPACK; VISIOCLIENT","456.00"

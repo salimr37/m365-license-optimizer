@@ -1,0 +1,12 @@
+# Generated reports and exports
+output/
+reports/
+*.log
+
+# Real pricing/config files (keep the .sample versions in source control)
+config/sku-prices.json
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
